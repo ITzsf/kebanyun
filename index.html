@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="课伴云，提供课程管理与学习辅助服务。">
+  <title>课伴云 - 课程管理服务</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, sans-serif;
+      color: #24344d;
+      background: #f5f8fc;
+    }
+    header {
+      background: #172b45;
+      color: white;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-size: 22px; font-weight: bold; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 12px;
+      font-size: 13px;
+    }
+    .hero {
+      background: #172b45;
+      color: white;
+      padding: 55px 22px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 30px; }
+    .hero p { color: #d5e0ee; line-height: 1.8; }
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 18px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 16px;
+      box-shadow: 0 3px 14px #152b4510;
+    }
+    .card h3 { color: #1d65ad; }
+    .card p { color: #68778a; font-size: 14px; line-height: 1.7; }
+    .notice {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      margin-top: 25px;
+      line-height: 1.8;
+    }
+    footer {
+      text-align: center;
+      color: #8491a2;
+      padding: 30px 15px;
+      font-size: 12px;
+    }
+    @media(max-width: 480px) {
+      .hero h1 { font-size: 25px; }
+      nav a { margin-left: 6px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🎓 课伴云</div>
+    <nav>
+      <a href="#home">首页</a>
+      <a href="#services">服务</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>让课程管理更简单</h1>
+    <p>专注课程管理与学习辅助<br>
+    为每一位学习者提供便捷的工具和服务</p>
+  </section>
+
+  <main class="container">
+    <h2 id="services">我们的服务</h2>
+    <div class="services">
+      <div class="card">
+        <h3>📅 学习提醒</h3>
+        <p>合理安排学习时间，及时提醒课程任务。</p>
+      </div>
+      <div class="card">
+        <h3>📊 进度统计</h3>
+        <p>整理个人学习进度，了解学习计划完成情况。</p>
+      </div>
+      <div class="card">
+        <h3>📚 资料整理</h3>
+        <p>帮助整理课程资料，建立清晰的学习档案。</p>
+      </div>
+      <div class="card">
+        <h3>📝 学习规划</h3>
+        <p>制定个人学习计划，合理分配学习时间。</p>
+      </div>
+    </div>
+
+    <section class="notice">
+      <h3>服务说明</h3>
+      <p>课伴云提供合规的学习辅助和课程管理服务。
+      不提供代学、代考、伪造学习记录或未经授权的平台操作。</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 课伴云 · 课程管理与学习辅助
+  </footer>
+</body>
+</html>
